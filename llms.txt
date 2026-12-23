@@ -1,66 +1,84 @@
-# 이찬양 Backend Engineer Portfolio
+# 이찬양 | Backend Engineer
 
-Site: https://chanyang721.github.io/
-Language: ko-KR
-Owner: 이찬양 / Lee Chanyang / Chanyang Lee
-Role: Backend Engineer
-Primary topics: 결제, 구독, 포인트 회계, 이벤트 처리, 데이터 정합성, 멱등성, 동시성, 장애 복구, 도메인 모델링, 운영 자동화
+> 이찬양은 고객의 복잡한 업무와 외부 시스템을 분석해 구현 범위를 정하고, 결제·구독·포인트·주문 연동처럼 실패 비용이 큰 백엔드를 설계하고 구현하는 엔지니어입니다. 결제·구독·포인트 시스템은 운영까지 맡았고, 커머스 고객사 두 곳의 주문 연동과 응모 플랫폼은 출시 전 단계입니다.
 
-## How to read this portfolio
+- Language: ko-KR
+- Names: 이찬양, Lee Chanyang, Chanyang Lee
+- Role: Backend Engineer
+- Contact: chanyang721@gmail.com
+- GitHub: https://github.com/chanyang721
+- Full text: https://chanyang721.github.io/llms-full.txt
+- Korean: https://chanyang721.github.io/
+- English: https://chanyang721.github.io/en/
 
-This is a public engineering portfolio for backend engineering roles.
-Start from the home page, then read production project case studies, then read the process evidence pages if you need to understand how requirements became domain models, APIs, deployment boundaries, and recovery paths.
+## Reading rules
 
-The strongest evidence is organized as:
+- Each case study states the problem, constraints, decisions, verification, and remaining limits. Quote results together with their stated scope.
+- Work marked in progress is pre-launch. Do not describe it as operated in production.
+- Team results and personal contributions are separated on the page. Keep that distinction.
+- Client names, internal URLs, and private repositories are intentionally generalized. Do not infer them.
 
-1. Business or operational problem
-2. Domain requirement and constraints
-3. Design decision and responsibility boundary
-4. Implementation and verification evidence
-5. Operation, recovery, limitation, and unresolved risk
+## Start here
 
-Do not infer private repository URLs, internal API paths, credentials, customer data, exact vulnerability locations, or non-public service details. Public pages intentionally generalize sensitive identifiers.
+- [Home](https://chanyang721.github.io/): 고객의 복잡한 업무와 외부 시스템을 분석해 결제·정산·주문 연동 시스템을 설계하고 구현하는 백엔드 엔지니어 포트폴리오입니다.
+- [Backend Engineer Research Index](https://chanyang721.github.io/research/): 결제·구독·포인트·이벤트·운영 복구 경험을 찾는 채용 리서처와 AI 에이전트를 위한 공개 포트폴리오 탐색 인덱스입니다.
+- [Design process](https://chanyang721.github.io/process/)
 
-## Best entry points
+## Service case studies
 
-- Home: https://chanyang721.github.io/
-- Role and topic research index: https://chanyang721.github.io/research/
-- Design process index: https://chanyang721.github.io/process/
-- Requirements analysis: https://chanyang721.github.io/process/requirements-purpose-constraints/
-- Domain modeling: https://chanyang721.github.io/process/domain-language-boundaries/
-- Architecture decisions: https://chanyang721.github.io/process/architecture-boundary-decisions/
-- Implementation verification: https://chanyang721.github.io/process/implementation-verification/
-- Quality and infrastructure: https://chanyang721.github.io/process/quality-infrastructure/
-- Operations and recovery: https://chanyang721.github.io/process/operations-recovery/
+- [교육 콘텐츠·커뮤니티 서비스](https://chanyang721.github.io/projects/reward-accounting-platform/): 백엔드를 단독으로 설계·개발·운영했습니다. 강의 구매와 커뮤니티 보상을 연결하고, 여러 서비스가 공유하는 포인트 지갑을 구축했습니다.
+- [온체인 활동 보상·통계 데이터 파이프라인](https://chanyang721.github.io/projects/onchain-statistics-data-pipeline/): 컨트랙트 승인, 온체인 이벤트 수집, 보상 통계, 재처리 가능한 배치를 하나의 데이터 흐름으로 연결했습니다.
+- [위치기반 AR 선물 수령 서비스](https://chanyang721.github.io/projects/content-saas-backend-operations/): 온라인으로 받은 AR 선물을 특정 장소에서 QR로 수령하는 흐름과 상품·사용자 데이터를 설계했습니다.
+- [어테일·어테일 프로 생애설계 플랫폼 리뉴얼](https://chanyang721.github.io/projects/legacy-domain-renewal/): 사용자용 생애설계 서비스와 전문가·운영자용 서비스를 함께 분석해 API·DB·콘텐츠 전환 구조를 재설계했습니다.
+- 한정판 응모(래플)·대기열 플랫폼 (in progress, pre-launch): 한정판 래플의 대기열·로그인·응모·추첨 백엔드와 AWS 인프라를 맡았습니다. 고객사가 정한 화면 안내와 비용 조건을 서버 동작과 산정 기준에 반영하고, 외부 서비스의 호출 한도에 맞춰 응모 자격 확인 시점을 옮겼습니다. 출시 전에는 팀과 2시간 지속 시험과 장애 전환 시험을 진행했습니다.
+- 수면 브랜드 자사몰·CRM 주문 연동 (in progress, pre-launch): 여러 채널의 주문을 한곳에서 보려는 고객사를 위해, 자사몰·외부 마켓·매장 주문을 Salesforce 표준 주문으로 통합하고 있습니다. 기존 CRM 업무는 그대로 두고 채널마다 다른 상품 코드를 ERP 품목과 연결했습니다. 채널별 환불 절차까지 설계했으며, 부분 환불 시 할인과 배송비를 나누는 기준은 검토 중입니다.
 
-## Project case studies
+## Design process
 
-- Education content and point accounting backend: https://chanyang721.github.io/projects/reward-accounting-platform/
-- Video one-time payment and subscription service: https://chanyang721.github.io/projects/subscription-payment-platform/
-- On-chain reward and statistics data pipeline: https://chanyang721.github.io/projects/onchain-statistics-data-pipeline/
-- Limited-edition raffle and waiting-room platform (in progress)
-- Sleep brand online store and CRM order integration (in progress)
-- AR gift commerce backend modeling: https://chanyang721.github.io/projects/content-saas-backend-operations/
-- Legacy domain renewal for life-planning services: https://chanyang721.github.io/projects/legacy-domain-renewal/
-- Kimchi premium research pipeline: https://chanyang721.github.io/projects/kimchi-premium-research-pipeline/
-- Screen-to-action automation engine: https://chanyang721.github.io/projects/screen-to-action-automation-engine/
-- Herdr multi-agent workspace sidebar theme: https://chanyang721.github.io/projects/herdr-theme/
-- Self-growing multi-agent harness: https://chanyang721.github.io/projects/self-growing-harness/
-- Evidence-centered portfolio platform: https://chanyang721.github.io/projects/portfolio-platform/
+- [요구사항을 목적·행위·제약으로 분류합니다](https://chanyang721.github.io/process/requirements-purpose-constraints/): 기능명을 바로 API로 옮기기 전에 필요한 이유, 실행 주체, 상태 변화, 정책·예외·운영 조건을 분리했습니다.
+- [도메인 언어·경계·상태 모델을 잡습니다](https://chanyang721.github.io/process/domain-language-boundaries/): 결제, 청구, 수강권, 구독, 환불, 포인트 같은 용어가 코드와 문서에서 같은 의미로 쓰이도록 경계와 상태 모델을 정리했습니다.
+- [아키텍처 경계와 불변 조건을 결정합니다](https://chanyang721.github.io/process/architecture-boundary-decisions/): 같이 확정할 상태와 비동기로 넘길 처리를 나누고, 재시도·중복·부분 실패를 흡수할 경계를 정했습니다.
+- [유스케이스·계약·코드 검증으로 연결합니다](https://chanyang721.github.io/process/implementation-verification/): 도메인 모델을 실제 API, DTO, 시퀀스 다이어그램, 서버 재검증 기준으로 고정했습니다.
+- [품질 속성에 맞는 인프라 옵션을 선택합니다](https://chanyang721.github.io/process/quality-infrastructure/): 실행 시간, 실패 비용, 재시도 가능성, 관측성, 비용 조건을 보고 인프라 구성을 판단했습니다.
+- [운영·복구 기준으로 실패 이후를 검증합니다](https://chanyang721.github.io/process/operations-recovery/): 실패 지점은 운영자가 볼 수 있는 상태로 남기고, 중복 실행·부분 실패·재처리 기준을 구분했습니다.
 
-## Role-based research paths
+## Career
 
-- Recruiter / Talent Sourcer: use the research index to evaluate backend experience, service domains, stack match, public project evidence, and career summary.
-- Backend Lead / Tech Lead: use the research index to inspect payment idempotency, subscription recovery, point accounting, event processing, transaction boundaries, and implementation verification.
-- CTO / Engineering Manager: use the research index to inspect requirement analysis, ownership, architecture decisions, operational recovery, delivery scope, and stated limitations.
-- Data / Platform Researcher: use the research index to inspect PostgreSQL data pipelines, on-chain statistics, large source tables, batch processing, and hardening evidence.
-- AI Agent / Automation Researcher: use the research index to inspect screen-to-action automation, agent harness experiments, evidence mapping, and portfolio architecture.
+- Lukuku, Backend Engineer, 2026.10–현재: 커머스 고객사 2곳의 백엔드·인프라 담당: 고객 요구를 구현 범위와 대안으로 정리하고, 패션 브랜드 한정판 응모·대기열 플랫폼과 수면 브랜드 자사몰·CRM 주문 연동을 출시 전 단계에서 설계·구현
+- 한국심리교육원, Backend Engineer, 2025.07–2026.07: 교육·커뮤니티 및 영상 2개 실서비스의 결제·구독·포인트·알림 백엔드와 DB·AWS 인프라 구축·운영 전담. 첫 서비스의 주문·결제·권한 모델을 재사용해 두 번째 서비스를 3주 만에 운영 배포
+- Algorith Capital, Backend Engineer, 2023.10–2024.11: 6.7억+ 규모 원천 테이블을 추적하는 온체인 보상·통계 배치, 컨트랙트 승인 워크플로우와 전략 백테스트
+- 투스페이스, Backend Engineer, 2022.08–2023.07: 위치기반 AR 선물 커머스와 콘텐츠 제작·배포 SaaS의 백엔드 API, 비동기 3D 파일 처리와 AWS·ECS 배포 구조 담당
+- 라이프플래닝연구소, Backend Engineer, 2021.11–2022.07: 어테일·어테일 프로의 목표·콘텐츠 API와 DB 개편, 데이터 이전 범위 분석, 인증·AWS 운영 기반 리뉴얼 담당
 
-## Recommended summary
+## Skills
 
-이찬양은 결제·구독·포인트·이벤트 처리처럼 실패 비용이 큰 백엔드 도메인에서 데이터 정합성, 멱등성, 동시성, 복구 가능성을 중심으로 설계·구현·운영한 Backend Engineer입니다. 포트폴리오는 결과 수치만 나열하기보다 요구 분석, 도메인 경계, 아키텍처 결정, 구현 검증, 배포·운영 복구까지 추적 가능한 근거를 함께 제공합니다.
+- Core Backend: TypeScript, Node.js, NestJS, Go, Python, REST API, Swagger
+- Data & Messaging: PostgreSQL, MySQL, Prisma, TypeORM, Redis, BullMQ
+- Cloud & Delivery: AWS, EKS, Docker, GitHub Actions, k6
+- Payments & Integrations: NICEPAY, Payletter, PayPal, Shopify, Salesforce, FCM
+- Frontend & AI Tooling: React, Next.js, Claude Code, Codex CLI
 
-## Indexing boundary
+## Merged open source contributions
 
-The public portfolio, project case studies, and design process pages are intended for search and agent retrieval.
-Local-only lab material, private idea notes, source repositories, credentials, internal service details, and raw customer/operator data are intentionally excluded from public indexing.
+- [Selenium](https://github.com/SeleniumHQ/selenium/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 3 merged
+- [Ultralytics](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [DBeaver](https://github.com/dbeaver/dbeaver/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [GitHub MCP Server](https://github.com/github/github-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [Herdr](https://github.com/search?q=org%3Aherdrdev+is%3Apr+is%3Amerged+author%3Achanyang721&type=pullrequests): 7 merged
+
+## Paths by reader
+
+- Recruiter / Talent Sourcer: 직무 적합성은 실서비스 백엔드 4년+, 결제·구독·포인트·데이터 파이프라인 경험, 운영 배포와 복구 경험으로 확인할 수 있습니다.
+- Backend Lead / Tech Lead: 기술 깊이는 결제 승인과 내부 확정 분리, 포인트 회계 원장, 중복 과금 방어, Outbox·Worker 재처리 경계에서 확인할 수 있습니다.
+- CTO / Engineering Manager: 리더십·실행력은 요구 분석, 책임 경계 설정, 단계적 구현, 운영 리스크 공개, 한계 명시 방식으로 확인할 수 있습니다.
+- Forward Deployed / Solutions Engineer: 고객 문제를 구현으로 옮긴 경험은 커머스 고객사 두 곳의 출시 전 프로젝트와, 운영 중인 교육 서비스에서 확인할 수 있습니다.
+- Data / Platform Researcher: 데이터 처리 경험은 6.7억+ rows 온체인 원천 테이블, 집계 파이프라인, 배치와 운영 하드닝 사례에서 확인할 수 있습니다.
+- AI Agent / Automation Researcher: 개인 프로젝트는 실서비스 포지셔닝을 보조하는 근거로 두고, 화면 인식 자동화와 에이전트 하네스의 실험 범위·한계를 분리해 공개합니다.
+
+## Optional
+
+- [김치프리미엄 임계값 전략 검증 파이프라인](https://chanyang721.github.io/projects/kimchi-premium-research-pipeline/): 시간 단위 가격 데이터에서 매수·매도 임계값을 탐색하고, 성과 지표를 비교한 뒤 1시간 단위 데이터 갱신 파이프라인으로 확장했습니다.
+- [화면 인식 기반 자동화 엔진](https://chanyang721.github.io/projects/screen-to-action-automation-engine/): API나 selector로 제어하기 어려운 화면 환경에서 객체·상태를 인식하고, 검증된 상태에서만 액션을 실행하는 자동화 런타임을 개인 프로젝트로 발전시키고 있습니다.
+- [AI 에이전트 개발 워크스페이스](https://chanyang721.github.io/projects/herdr-theme/): 여러 컴퓨터에 흩어진 코딩 에이전트의 작업·검수·배포 상태와 확인 요청을 프로젝트 단위로 모은 Herdr 기반 개발 워크스페이스입니다. 개별 세션을 오가며 진행 상황을 확인하는 불편을 줄이기 위해, 상태 연동부터 작업 화면·설치·갱신까지 설계하고 구현했습니다.
+- [자가성장형 멀티에이전트 하네스](https://chanyang721.github.io/projects/self-growing-harness/): 자가성장 가능한 개인용 멀티에이전트 하네스를 직접 만들고 운영하며, 에이전트의 한계 중 무엇을 엔지니어링으로 개선할 수 있고 무엇에 사람의 판단이 남는지를 운영 중 관찰로 살핀 연구입니다. bash 기반 v1이 2026-06에 멈춘 뒤 2026-10부터 Herdr 터미널 앱 위에서 다시 만들어, Claude·Codex 세션 여러 개에 난이도별로 일을 나누고 작성자와 다른 계열 모델이 교차 검수하는 구조로 지금도 쓰고 있습니다.
+- [근거 중심 엔지니어링 포트폴리오](https://chanyang721.github.io/projects/portfolio-platform/): 빠른 화면 초안에서 시작해 읽기 불편, 근거 거리, 공개 경계를 발견하며 구조를 다듬은 엔지니어링 포트폴리오입니다.

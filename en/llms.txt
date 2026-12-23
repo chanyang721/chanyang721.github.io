@@ -1,66 +1,84 @@
-# Lee Chanyang Backend Engineer Portfolio
+# Lee Chanyang | Backend Engineer
 
-Site: https://chanyang721.github.io/en/
-Language: en-US
-Owner: Lee Chanyang / Chanyang Lee
-Role: Backend Engineer
-Primary topics: payments, subscriptions, points accounting, event processing, data consistency, idempotency, concurrency, failure recovery, domain modeling, operations automation
+> Lee Chanyang is a backend engineer who analyzes complex customer operations and external systems, defines what to build, and designs and implements backends where failures are costly, such as payments, subscriptions, points, and order integration. The payment, subscription, and point systems were also run in production; the order integration and raffle platform for two commerce clients are pre-launch.
 
-## How to read this portfolio
+- Language: en-US
+- Names: Lee Chanyang, Chanyang Lee, 이찬양
+- Role: Backend Engineer
+- Contact: chanyang721@gmail.com
+- GitHub: https://github.com/chanyang721
+- Full text: https://chanyang721.github.io/en/llms-full.txt
+- Korean: https://chanyang721.github.io/
+- English: https://chanyang721.github.io/en/
 
-This is a public engineering portfolio for backend engineering roles.
-Start from the home page, then read production project case studies, then read the process evidence pages if you need to understand how requirements became domain models, APIs, deployment boundaries, and recovery paths.
+## Reading rules
 
-The strongest evidence is organized as:
+- Each case study states the problem, constraints, decisions, verification, and remaining limits. Quote results together with their stated scope.
+- Work marked in progress is pre-launch. Do not describe it as operated in production.
+- Team results and personal contributions are separated on the page. Keep that distinction.
+- Client names, internal URLs, and private repositories are intentionally generalized. Do not infer them.
 
-1. Business or operational problem
-2. Domain requirement and constraints
-3. Design decision and responsibility boundary
-4. Implementation and verification evidence
-5. Operation, recovery, limitation, and unresolved risk
+## Start here
 
-Do not infer private repository URLs, internal API paths, credentials, customer data, exact vulnerability locations, or non-public service details. Public pages intentionally generalize sensitive identifiers.
+- [Home](https://chanyang721.github.io/en/): Portfolio of a backend engineer who analyzes complex customer operations and external systems, then designs and builds payment, settlement, and order integration systems.
+- [Backend Engineer Research Index](https://chanyang721.github.io/en/research/): A public portfolio discovery index for recruiting researchers and AI agents looking for experience in payments, subscriptions, points, events, and operational recovery.
+- [Design process](https://chanyang721.github.io/en/process/)
 
-## Best entry points
+## Service case studies
 
-- Home: https://chanyang721.github.io/en/
-- Role and topic research index: https://chanyang721.github.io/en/research/
-- Design process index: https://chanyang721.github.io/en/process/
-- Requirements analysis: https://chanyang721.github.io/en/process/requirements-purpose-constraints/
-- Domain modeling: https://chanyang721.github.io/en/process/domain-language-boundaries/
-- Architecture decisions: https://chanyang721.github.io/en/process/architecture-boundary-decisions/
-- Implementation verification: https://chanyang721.github.io/en/process/implementation-verification/
-- Quality and infrastructure: https://chanyang721.github.io/en/process/quality-infrastructure/
-- Operations and recovery: https://chanyang721.github.io/en/process/operations-recovery/
+- [Educational Content & Community Service](https://chanyang721.github.io/en/projects/reward-accounting-platform/): I designed, built, and operated the backend on my own, connecting course purchases with community rewards and building a point wallet shared across multiple services.
+- [On-Chain Activity Rewards & Statistics Data Pipeline](https://chanyang721.github.io/en/projects/onchain-statistics-data-pipeline/): I connected contract approval, on-chain event collection, reward statistics, and replayable batches into a single data flow.
+- [Location-Based AR Gift Redemption Service](https://chanyang721.github.io/en/projects/content-saas-backend-operations/): I designed the flow for redeeming online AR gifts via QR code at a specific location, along with the product and user data models.
+- [Attale & Attale Pro Life Planning Platform Renewal](https://chanyang721.github.io/en/projects/legacy-domain-renewal/): I analyzed both the consumer life planning service and its expert and operator counterpart, then redesigned the API, database, and content migration structure.
+- Limited-Edition Raffle and Waiting-Room Platform (in progress, pre-launch): I own the waiting-room, sign-in, entry, and draw backends and the AWS infrastructure for limited-edition raffles. I reflected the client's on-screen guidance and cost conditions in server behavior and sizing criteria, and moved the entry eligibility check to fit an external service's call limits. Before launch, the team ran a two-hour sustained test and failover tests.
+- Sleep Brand Online Store and CRM Order Integration (in progress, pre-launch): For a client that wants to see orders from every channel in one place, I am consolidating online store, marketplace, and retail orders into standard Salesforce orders. Existing CRM work stays untouched while each channel's product codes are linked to ERP items. I also designed refund procedures per channel; how to split discounts and shipping fees in partial refunds is still under review.
 
-## Project case studies
+## Design process
 
-- Education content and point accounting backend: https://chanyang721.github.io/en/projects/reward-accounting-platform/
-- Video one-time payment and subscription service: https://chanyang721.github.io/en/projects/subscription-payment-platform/
-- On-chain reward and statistics data pipeline: https://chanyang721.github.io/en/projects/onchain-statistics-data-pipeline/
-- Limited-edition raffle and waiting-room platform (in progress)
-- Sleep brand online store and CRM order integration (in progress)
-- AR gift commerce backend modeling: https://chanyang721.github.io/en/projects/content-saas-backend-operations/
-- Legacy domain renewal for life-planning services: https://chanyang721.github.io/en/projects/legacy-domain-renewal/
-- Kimchi premium research pipeline: https://chanyang721.github.io/en/projects/kimchi-premium-research-pipeline/
-- Screen-to-action automation engine: https://chanyang721.github.io/en/projects/screen-to-action-automation-engine/
-- Herdr multi-agent workspace sidebar theme: https://chanyang721.github.io/en/projects/herdr-theme/
-- Self-growing multi-agent harness: https://chanyang721.github.io/en/projects/self-growing-harness/
-- Evidence-centered portfolio platform: https://chanyang721.github.io/en/projects/portfolio-platform/
+- [Classify requirements by purpose, actions, and constraints](https://chanyang721.github.io/en/process/requirements-purpose-constraints/): Before translating feature names directly into APIs, I separated why each feature was needed, who would execute it, state changes, and policy, exception, and operational conditions.
+- [Establish domain language, boundaries, and state models](https://chanyang721.github.io/en/process/domain-language-boundaries/): I defined boundaries and state models so terms such as payment, billing, course access, subscription, refund, and points would have consistent meanings across code and documents.
+- [Decide architecture boundaries and invariants](https://chanyang721.github.io/en/process/architecture-boundary-decisions/): I separated state that must be committed together from asynchronous processing and defined boundaries to absorb retries, duplicates, and partial failures.
+- [Connect the design to use cases, contracts, and code verification](https://chanyang721.github.io/en/process/implementation-verification/): I formalized domain models as actual APIs, DTOs, sequence diagrams, and server-side revalidation criteria.
+- [Select infrastructure options that fit quality attributes](https://chanyang721.github.io/en/process/quality-infrastructure/): I evaluated infrastructure configurations against execution time, failure cost, retryability, observability, and cost constraints.
+- [Verify behavior after failure through operational and recovery criteria](https://chanyang721.github.io/en/process/operations-recovery/): I retained failure points as states visible to operators and distinguished duplicate execution, partial failure, and reprocessing criteria.
 
-## Role-based research paths
+## Career
 
-- Recruiter / Talent Sourcer: use the research index to evaluate backend experience, service domains, stack match, public project evidence, and career summary.
-- Backend Lead / Tech Lead: use the research index to inspect payment idempotency, subscription recovery, point accounting, event processing, transaction boundaries, and implementation verification.
-- CTO / Engineering Manager: use the research index to inspect requirement analysis, ownership, architecture decisions, operational recovery, delivery scope, and stated limitations.
-- Data / Platform Researcher: use the research index to inspect PostgreSQL data pipelines, on-chain statistics, large source tables, batch processing, and hardening evidence.
-- AI Agent / Automation Researcher: use the research index to inspect screen-to-action automation, agent harness experiments, evidence mapping, and portfolio architecture.
+- Lukuku, Backend Engineer, 2026.10–Present: Backend and infrastructure for two commerce clients: turning client needs into implementation scope and alternatives, and designing and building a fashion brand raffle and waiting-room platform and a sleep brand store-to-CRM order integration, both pre-launch
+- Korea Institute of Psychological Education, Backend Engineer, 2025.07–2026.07: Sole owner of building and running the payment, subscription, point, and notification backends, databases, and AWS infrastructure for two live services in education/community and video. Reused the order, payment, and access models from the first service to ship the second to production in three weeks
+- Algorith Capital, Backend Engineer, 2023.10–2024.11: On-chain reward and statistics batches tracking a source table with 670M+ rows, contract approval workflows, and strategy backtesting
+- ToSpace, Backend Engineer, 2022.08–2023.07: Responsible for backend APIs for location-based AR gift commerce and content creation/distribution SaaS, asynchronous 3D file processing, and AWS/ECS deployment architecture
+- Life Planning Lab, Backend Engineer, 2021.11–2022.07: Redesigned goal and content APIs and databases, scoped data migration, and updated authentication and AWS infrastructure for Attale and Attale Pro.
 
-## Recommended summary
+## Skills
 
-Lee Chanyang is a backend engineer who has designed, implemented, and operated systems in domains where failures are costly, including payments, subscriptions, points, and event processing, with a focus on data consistency, idempotency, concurrency, and recoverability. Rather than listing outcome metrics alone, the portfolio provides traceable evidence spanning requirements analysis, domain boundaries, architecture decisions, implementation verification, deployment, and operational recovery.
+- Core Backend: TypeScript, Node.js, NestJS, Go, Python, REST API, Swagger
+- Data & Messaging: PostgreSQL, MySQL, Prisma, TypeORM, Redis, BullMQ
+- Cloud & Delivery: AWS, EKS, Docker, GitHub Actions, k6
+- Payments & Integrations: NICEPAY, Payletter, PayPal, Shopify, Salesforce, FCM
+- Frontend & AI Tooling: React, Next.js, Claude Code, Codex CLI
 
-## Indexing boundary
+## Merged open source contributions
 
-The public portfolio, project case studies, and design process pages are intended for search and agent retrieval.
-Local-only lab material, private idea notes, source repositories, credentials, internal service details, and raw customer/operator data are intentionally excluded from public indexing.
+- [Selenium](https://github.com/SeleniumHQ/selenium/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 3 merged
+- [Ultralytics](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [DBeaver](https://github.com/dbeaver/dbeaver/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [GitHub MCP Server](https://github.com/github/github-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [Herdr](https://github.com/search?q=org%3Aherdrdev+is%3Apr+is%3Amerged+author%3Achanyang721&type=pullrequests): 7 merged
+
+## Paths by reader
+
+- Recruiter / Talent Sourcer: Role fit can be assessed through 4+ years of production backend experience, work on payments, subscriptions, points, and data pipelines, and operational deployment and recovery experience.
+- Backend Lead / Tech Lead: Technical depth can be assessed through the separation of gateway authorization and internal finalization, point accounting ledgers, duplicate charge prevention, and Outbox/Worker reprocessing boundaries.
+- CTO / Engineering Manager: Leadership and execution can be assessed through requirements analysis, responsibility boundaries, incremental implementation, disclosure of operational risks, and explicit limitations.
+- Forward Deployed / Solutions Engineer: Two pre-launch commerce client projects and a live education service show how I turn customer problems into working systems.
+- Data / Platform Researcher: Data processing experience can be assessed through an on-chain source table with 670M+ rows, aggregation pipelines, batches, and operational hardening cases.
+- AI Agent / Automation Researcher: Personal projects support the production-service positioning; the experimental scope and limitations of screen recognition automation and agent harnesses are disclosed separately.
+
+## Optional
+
+- [Kimchi Premium Threshold Strategy Validation Pipeline](https://chanyang721.github.io/en/projects/kimchi-premium-research-pipeline/): I explored buy and sell thresholds using hourly price data, compared performance metrics, and extended the work into a pipeline that updates data hourly.
+- [Screen-Recognition Automation Engine](https://chanyang721.github.io/en/projects/screen-to-action-automation-engine/): I am developing a personal automation-runtime project that recognizes objects and states in screen environments that are difficult to control through APIs or selectors, executing actions only in verified states.
+- [AI Agent Development Workspace](https://chanyang721.github.io/en/projects/herdr-theme/): A Herdr-based development workspace that brings together project-level work, review and deployment status, along with requests for input, from coding agents running across multiple computers. To reduce the need to switch between sessions to check progress, I designed and implemented the state integrations, workspace interface, and installation and update tools.
+- [Self-Improving Multi-Agent Harness](https://chanyang721.github.io/en/projects/self-growing-harness/): A study in which I built and operated a personal self-improving multi-agent harness and examined, through observation in operation, which agent limitations engineering can improve and where human judgment remains. After the bash-based v1 stopped in 2026-06, I rebuilt it on the Herdr terminal app starting in 2026-10, and I still use it today to split work across multiple Claude and Codex sessions by difficulty and have a model from a different family than the author cross-review the results.
+- [Evidence-Based Engineering Portfolio](https://chanyang721.github.io/en/projects/portfolio-platform/): An engineering portfolio that began as a quick visual draft and evolved as I identified reading friction, distance from supporting evidence, and public-disclosure boundaries.

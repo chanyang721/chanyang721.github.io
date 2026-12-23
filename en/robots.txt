@@ -1,4 +1,0 @@
-User-Agent: *
-Allow: /
-
-Sitemap: https://chanyang721.github.io/en/sitemap.xml
