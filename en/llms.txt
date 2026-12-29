@@ -31,7 +31,7 @@
 - [Location-Based AR Gift Redemption Service](https://chanyang721.github.io/en/projects/content-saas-backend-operations/): I designed the flow for redeeming online AR gifts via QR code at a specific location, along with the product and user data models.
 - [Attale & Attale Pro Life Planning Platform Renewal](https://chanyang721.github.io/en/projects/legacy-domain-renewal/): I analyzed both the consumer life planning service and its expert and operator counterpart, then redesigned the API, database, and content migration structure.
 - Limited-Edition Raffle and Waiting-Room Platform (in progress, pre-launch): I own the waiting-room, sign-in, entry, and draw backends and the AWS infrastructure for limited-edition raffles. I reflected the client's on-screen guidance and cost conditions in server behavior and sizing criteria, and moved the entry eligibility check to fit an external service's call limits. Before launch, the team ran a two-hour sustained test and failover tests.
-- Sleep Brand Online Store and CRM Order Integration (in progress, pre-launch): For a client that wants to see orders from every channel in one place, I am consolidating online store, marketplace, and retail orders into standard Salesforce orders. Existing CRM work stays untouched while each channel's product codes are linked to ERP items. I also designed refund procedures per channel; how to split discounts and shipping fees in partial refunds is still under review.
+- Sleep Brand Online Store and CRM Order Integration (in progress, pre-launch): For a client unifying orders across channels, I am integrating brand-store, marketplace, and store orders into Salesforce standard orders. Existing CRM workflows stay intact while channel product codes map to ERP items, and Sandbox PoCs verified partner permission limits and store return-settlement flows in advance. Channel refund flows are designed, while rules for splitting discounts and shipping in partial refunds remain under review.
 
 ## Design process
 
@@ -55,8 +55,9 @@
 - Core Backend: TypeScript, Node.js, NestJS, Go, Python, REST API, Swagger
 - Data & Messaging: PostgreSQL, MySQL, Prisma, TypeORM, Redis, BullMQ
 - Cloud & Delivery: AWS, EKS, Docker, GitHub Actions, k6
-- Payments & Integrations: NICEPAY, Payletter, PayPal, Shopify, Salesforce, FCM
+- Payments & Integrations: NICEPAY, Payletter, PayPal, Toss Payments, Shopify, Salesforce, FCM
 - Frontend & AI Tooling: React, Next.js, Claude Code, Codex CLI
+- Collaboration: Slack, Linear
 
 ## Merged open source contributions
 

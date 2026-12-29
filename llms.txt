@@ -31,7 +31,7 @@
 - [위치기반 AR 선물 수령 서비스](https://chanyang721.github.io/projects/content-saas-backend-operations/): 온라인으로 받은 AR 선물을 특정 장소에서 QR로 수령하는 흐름과 상품·사용자 데이터를 설계했습니다.
 - [어테일·어테일 프로 생애설계 플랫폼 리뉴얼](https://chanyang721.github.io/projects/legacy-domain-renewal/): 사용자용 생애설계 서비스와 전문가·운영자용 서비스를 함께 분석해 API·DB·콘텐츠 전환 구조를 재설계했습니다.
 - 한정판 응모(래플)·대기열 플랫폼 (in progress, pre-launch): 한정판 래플의 대기열·로그인·응모·추첨 백엔드와 AWS 인프라를 맡았습니다. 고객사가 정한 화면 안내와 비용 조건을 서버 동작과 산정 기준에 반영하고, 외부 서비스의 호출 한도에 맞춰 응모 자격 확인 시점을 옮겼습니다. 출시 전에는 팀과 2시간 지속 시험과 장애 전환 시험을 진행했습니다.
-- 수면 브랜드 자사몰·CRM 주문 연동 (in progress, pre-launch): 여러 채널의 주문을 한곳에서 보려는 고객사를 위해, 자사몰·외부 마켓·매장 주문을 Salesforce 표준 주문으로 통합하고 있습니다. 기존 CRM 업무는 그대로 두고 채널마다 다른 상품 코드를 ERP 품목과 연결했습니다. 채널별 환불 절차까지 설계했으며, 부분 환불 시 할인과 배송비를 나누는 기준은 검토 중입니다.
+- 수면 브랜드 자사몰·CRM 주문 연동 (in progress, pre-launch): 여러 채널의 주문을 한곳에서 보려는 고객사를 위해, 자사몰·외부 마켓·매장 주문을 Salesforce 표준 주문으로 통합하고 있습니다. 기존 CRM 업무는 그대로 두고 채널별 상품 코드를 ERP 품목과 연결했으며, Sandbox PoC로 파트너 권한 제약과 매장 반품·정산 흐름을 사전 검증했습니다. 채널별 환불 절차까지 설계했으며, 부분 환불 시 할인과 배송비를 나누는 기준은 검토 중입니다.
 
 ## Design process
 
@@ -55,8 +55,9 @@
 - Core Backend: TypeScript, Node.js, NestJS, Go, Python, REST API, Swagger
 - Data & Messaging: PostgreSQL, MySQL, Prisma, TypeORM, Redis, BullMQ
 - Cloud & Delivery: AWS, EKS, Docker, GitHub Actions, k6
-- Payments & Integrations: NICEPAY, Payletter, PayPal, Shopify, Salesforce, FCM
+- Payments & Integrations: NICEPAY, Payletter, PayPal, Toss Payments, Shopify, Salesforce, FCM
 - Frontend & AI Tooling: React, Next.js, Claude Code, Codex CLI
+- Collaboration: Slack, Linear
 
 ## Merged open source contributions
 
