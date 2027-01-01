@@ -65,6 +65,7 @@
 - [Ultralytics](https://github.com/ultralytics/ultralytics/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
 - [DBeaver](https://github.com/dbeaver/dbeaver/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
 - [GitHub MCP Server](https://github.com/github/github-mcp-server/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
+- [pywin32](https://github.com/mhammond/pywin32/pulls?q=is%3Apr+is%3Amerged+author%3Achanyang721): 1 merged
 - [Herdr](https://github.com/search?q=org%3Aherdrdev+is%3Apr+is%3Amerged+author%3Achanyang721&type=pullrequests): 7 merged
 
 ## Paths by reader
